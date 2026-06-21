@@ -1,0 +1,52 @@
+.root {
+    -fx-background-color: #f5f7fb;
+}
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 14, 0, 0, 4);
+}
+
+.app-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.app-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #667085;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+}
+
+.soft-field, .soft-area {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #d0d5dd;
+    -fx-background-color: white;
+}
+
+.btn-primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+}
+
+.btn-soft {
+    -fx-background-color: #eef2ff;
+    -fx-text-fill: #1e40af;
+    -fx-background-radius: 10;
+    -fx-font-weight: bold;
+}
+
+.status.ok {
+    -fx-text-fill: #15803d;
+}
+
+.status.err {
+    -fx-text-fill: #dc2626;
+}
